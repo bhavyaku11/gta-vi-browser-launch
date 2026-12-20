@@ -2,7 +2,19 @@
 
 Welcome to Vice City. No install, no launcher — just open it in your browser, turn your sound up, and wait for the end.
 
+![Title screen with PLAY GTA VI prompt](docs/screenshots/title.jpg)
+
 > **Best experienced with sound on.** Let the loading bar hit 36% (or 100%), pick your setup preferences, and stay all the way through the intro sequence. **No spoilers.**
+
+## Preview
+
+| Loading Sequence | Intro Sequence |
+| :---: | :---: |
+| ![Loading screen at 45 percent with Start enabled](docs/screenshots/loading.jpg) | ![Intro collage sequence frame](docs/screenshots/studio.jpg) |
+
+| Setup Flow | Advanced Settings |
+| :---: | :---: |
+| ![Navigation Experience setup screen](docs/screenshots/setup.jpg) | ![Settings menu with seven tabs and key bindings](docs/screenshots/settings.jpg) |
 
 ## What's Inside
 
